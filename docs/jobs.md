@@ -14,7 +14,7 @@
 
 ## Current Job Listings (1)
 
-_Generated: 2026-12-16T02:07:10.938Z_
+_Generated: 2026-12-16T16:56:56.288Z_
 
 ### Internship
 
