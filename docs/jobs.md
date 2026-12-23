@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. EUGEN IONESCO, NR.1A |
 | Website | [https://www.artsoft-consult.ro](https://www.artsoft-consult.ro) |
 | Careers | [https://www.artsoft-consult.ro/careers/job-openings](https://www.artsoft-consult.ro/careers/job-openings) |
-| Last Scraped | 2026-12-19 |
+| Last Scraped | 2026-12-23 |
 
 ## Current Job Listings (1)
 
-_Generated: 2026-12-19T11:45:54.727Z_
+_Generated: 2026-12-23T13:28:20.986Z_
 
 ### Internship
 
